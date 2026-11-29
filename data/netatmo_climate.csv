@@ -9712,3 +9712,5 @@ timestamp,temp_indoor,temp_outdoor,setpoint,boiler,pressure
 1795990510,22.4,-3.9,21,False,1032.7
 1795990813,22.4,-4,21,False,1032.7
 1795991111,22.3,-4,21,False,1032.7
+1795991414,22.3,-4,21,False,1032.7
+1795991707,22.3,-4,21,False,1032.7
